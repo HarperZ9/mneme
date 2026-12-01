@@ -1,7 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarperZ9/mneme/main/docs/art/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/HarperZ9/mneme/main/docs/art/hero-light.svg" alt="mneme: Agent memory with source provenance and re-derivable recall receipts. Layered rings drawn in fine lines, each slightly deformed, tighten around a bright core." width="100%">
-</picture>
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-mneme.svg" alt="Mneme: Local agent memory with turn provenance, drift checks, and receipts." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://github.com/HarperZ9/flywheel">The Flywheel</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
 
 # Mneme
 
